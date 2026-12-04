@@ -17,7 +17,7 @@ const navItems: NavItem[] = [
     href: "/",
   },
    { label: "Buy a Home", href: "/buy-a-home" },
-  { label: "Mortgage Calculators", href: "/mortgage-Calculator" },
+  { label: "Mortgage Calculator", href: "/mortgage-Calculators" },
   {
     label: "Learning Center",
     submenu: [
