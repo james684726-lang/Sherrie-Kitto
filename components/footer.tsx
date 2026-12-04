@@ -77,7 +77,7 @@ export function Footer() {
             <ul className="space-y-2">
               <li>
                 <Link
-                  href="/buy-home/mortgage-basics"
+                  href="learning-center/mortgage-basics"
                   className="text-white hover:text-primary transition-colors text-sm"
                 >
                   Mortgage Basics
