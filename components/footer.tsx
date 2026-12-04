@@ -46,26 +46,26 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/refinance"
+                  href="/learning-center/loan-process"
                   className="text-white  hover:text-primary transition-colors text-sm"
                 >
-                  Refinance
+                  Loan Process
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/mortgage"
+                  href="/mortgage-Calculators"
                   className="text-white hover:text-primary transition-colors text-sm"
                 >
-                  Mortgages
+                  Mortgage Calculators
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/calculators"
+                  href="/about/testimonials"
                   className="text-white hover:text-primary transition-colors text-sm"
                 >
-                  Calculators
+                  Testimonials
                 </Link>
               </li>
             </ul>

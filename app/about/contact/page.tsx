@@ -69,7 +69,7 @@ export default function ContactPage() {
               className="md:col-span-4 bg-[#1D81A8] p-6 sm:p-8 md:p-10 text-white flex flex-col justify-center"
             >
               <h2 className="text-2xl sm:text-3xl font-bold mb-6">
-                Contact Us
+                Contact Us nnnn
               </h2>
 
               <div className="space-y-5">

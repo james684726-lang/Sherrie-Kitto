@@ -239,7 +239,7 @@ export default function MortgageRateOptions() {
                   Get Your Mortgage Questions Answered Today!
                 </h3>
                 <Link
-                  href="/contact"
+                  href="/about/contact"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-white text-[#1D87A1] rounded-xl font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
                 >
                   <Phone size={18} />
